@@ -1,0 +1,12 @@
+{
+  "nome": "Onda em Pé (demo)",
+  "altura_mm": 180,
+  "raio_max_mm": 55,
+  "aneis": 60,
+  "segmentos": 96,
+  "ondulacao": 0.18,
+  "torcao_graus": 35,
+  "parede_mm": 1.6,
+  "material": "PLA",
+  "mesa_mm": [220, 220, 250]
+}
