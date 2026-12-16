@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="100%" height="100%" fill="#14161a"/>
+<text x="40" y="40" fill="#ece5d8" font-family="monospace" font-size="17">Volume por faixa de altura (cm³) — Onda em Pé (demo)</text>
+<rect x="90" y="275.8" width="42" height="124.2" fill="#c9b18c"/>
+<text x="111" y="267.8" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">60.1</text>
+<text x="111" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">0mm</text><rect x="156" y="210.1" width="42" height="189.9" fill="#c9b18c"/>
+<text x="177" y="202.1" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">91.9</text>
+<text x="177" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">18mm</text><rect x="222" y="193.9" width="42" height="206.1" fill="#c9b18c"/>
+<text x="243" y="185.9" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">99.7</text>
+<text x="243" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">36mm</text><rect x="288" y="187.7" width="42" height="212.3" fill="#c9b18c"/>
+<text x="309" y="179.7" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">102.7</text>
+<text x="309" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">54mm</text><rect x="354" y="137.8" width="42" height="262.2" fill="#c9b18c"/>
+<text x="375" y="129.8" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">126.8</text>
+<text x="375" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">72mm</text><rect x="420" y="80.0" width="42" height="320.0" fill="#c9b18c"/>
+<text x="441" y="72.0" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">154.8</text>
+<text x="441" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">90mm</text><rect x="486" y="90.7" width="42" height="309.3" fill="#c9b18c"/>
+<text x="507" y="82.7" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">149.6</text>
+<text x="507" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">108mm</text><rect x="552" y="155.7" width="42" height="244.3" fill="#c9b18c"/>
+<text x="573" y="147.7" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">118.2</text>
+<text x="573" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">126mm</text><rect x="618" y="227.4" width="42" height="172.6" fill="#c9b18c"/>
+<text x="639" y="219.4" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">83.5</text>
+<text x="639" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">144mm</text><rect x="684" y="329.8" width="42" height="70.2" fill="#c9b18c"/>
+<text x="705" y="321.8" fill="#ece5d8" font-family="monospace" font-size="12" text-anchor="middle">33.9</text>
+<text x="705" y="422" fill="#8a97a5" font-family="monospace" font-size="12" text-anchor="middle">162mm</text>
+<line x1="70" y1="400" x2="770" y2="400" stroke="#5b6672" stroke-width="2"/>
+<text x="40" y="440" fill="#8a97a5" font-family="monospace" font-size="12">ARA 887 Escultura Digital · total 1021.2 cm³ · troncos de cone entre anéis</text>
+</svg>
